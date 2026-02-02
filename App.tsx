@@ -6,6 +6,7 @@ import { trackUsage } from './firebaseService';
 import Sidebar from './components/Sidebar';
 import SearchBar from './components/SearchBar';
 import LeadCard from './components/LeadCard';
+import { Analytics } from '@vercel/analytics/react';
 
 enum View {
   HOME = 'HOME',
@@ -505,6 +506,7 @@ const App: React.FC = () => {
           )}
         </div>
       </Sidebar>
+      <Analytics />
     </div>
   );
 };
